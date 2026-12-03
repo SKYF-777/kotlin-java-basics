@@ -1,8 +1,8 @@
-package org.example.lesson02.task2
+package lesson02.task2
 
 fun main() {
     print("Введите баллы от 0 до 100: ")
-    val score = readln().toInt()
+    val score = readln().toIntOrNull()
 
     when (score) {
         in 90..100 -> println("Оценка A")
@@ -10,6 +10,6 @@ fun main() {
         in 50..74 -> println("Оценка C")
         in 30..49 -> println("Оценка D")
         in 0..29 -> println("Оценка F")
-        else -> println("Некорректный ввод!")
+        else -> println("Некорректный ввод!!!")
     }
 }
