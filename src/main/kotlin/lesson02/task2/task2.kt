@@ -2,7 +2,7 @@ package lesson02.task2
 
 fun main() {
     print("Введите баллы от 0 до 100: ")
-    val score = readln().toInt()
+    val score = readln().toIntOrNull()
 
     when (score) {
         in 90..100 -> println("Оценка A")
