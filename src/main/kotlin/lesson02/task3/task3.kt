@@ -1,4 +1,4 @@
-package org.example.lesson02.task3
+package lesson02.task3
 
 fun main() {
     print("Число N: ")
