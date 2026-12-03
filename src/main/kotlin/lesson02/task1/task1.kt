@@ -1,4 +1,4 @@
-package org.example.lesson02.task1
+package lesson02.task1
 
 
 fun main() {
