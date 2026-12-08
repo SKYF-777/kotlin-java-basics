@@ -2,28 +2,28 @@ package org.example;
 
 import java.util.Scanner;
 
-public class HomeWork {
-	public static void main() {
-		Scanner scanner = new Scanner(System.in);
-
-		System.out.print("Длина: ");
-		double length = scanner.nextDouble();
-
-		System.out.print("Ширина: ");
-		double width = scanner.nextDouble();
-
-		if (length < 0 || width < 0) {
-			System.out.println("Ошибка!Отрицательное значение.");
-		} else {
-			double perimeter = 2 * (length + width);
-			double area = length * width;
-
-			System.out.println("Периметр прямоугольника = " + perimeter);
-			System.out.println("Площадь прямоугольника = " + area);
-		}
-		scanner.close();
-	}
-}
+//public class HomeWork {
+//	public static void main() {
+//		Scanner scanner = new Scanner(System.in);
+//
+//		System.out.print("Длина: ");
+//		double length = scanner.nextDouble();
+//
+//		System.out.print("Ширина: ");
+//		double width = scanner.nextDouble();
+//
+//		if (length < 0 || width < 0) {
+//			System.out.println("Ошибка!Отрицательное значение.");
+//		} else {
+//			double perimeter = 2 * (length + width);
+//			double area = length * width;
+//
+//			System.out.println("Периметр прямоугольника = " + perimeter);
+//			System.out.println("Площадь прямоугольника = " + area);
+//		}
+//		scanner.close();
+//	}
+//}
 
 //public class HomeWork {
 //	public static void main() {
@@ -66,3 +66,27 @@ public class HomeWork {
 //	}
 //
 //}
+//
+//public class HomeWork {
+//	public static String uppercase(String input) {
+//		StringBuilder stringBuilder = new StringBuilder();
+//		for (int i = 0; i < input.length(); i++) {
+//			char c = input.charAt(i);
+//			if(c >= 'a' && c <= 'z') {
+//				stringBuilder.append((char)(c - 32));
+//			}else{
+//				stringBuilder.append(c);
+//			}
+//		}
+//		return stringBuilder.toString();
+//	}
+//}
+
+public class HomeWork {
+	public static void main(String[] args) {
+		Scanner scanner = new Scanner(System.in);
+		char c = scanner.nextLine().charAt(0);
+		System.out.println((int)c);
+		scanner.close();
+	}
+}
