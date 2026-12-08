@@ -1,7 +1,7 @@
 package org.example.lesson04.task1
 
 fun  reverseWords(input: String): String {
-    val result = StringBuilder() //В созданный пустой СтригБилдер будет записываться результат
+    val result = StringBuilder() //В созданный пустой StringBuilder будет записываться результат
     var start = 0 //Начало слова
     val inputTrim = input.trim()//Убираем пробелы по краям если они есть
 
