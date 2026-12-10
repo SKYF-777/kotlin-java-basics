@@ -82,11 +82,47 @@ import java.util.Scanner;
 //	}
 //}
 
+//public class HomeWork {
+//	public static void main(String[] args) {
+//		Scanner sc = new Scanner(System.in);
+//
+//		int[] array = KeyBoard.getKeyboard(sc);
+//		int max = array[0];
+//		int min = array[0];
+//		int secondMax = array[0];
+//		int secondMin = array[0];
+//
+//		for (int i = 1; i < array.length; i++) {
+//			if (max < array[i]) {
+//				secondMax = max;
+//				max = array[i];
+//			}
+//			if (min > array[i]) {
+//				secondMin = min;
+//				min = array[i];
+//			}
+//		}
+//
+//		System.out.println("максимально значение: " + max + "/n Минимальное значение" + min);
+//		System.out.println("максимально значение: " + secondMax + "/n Минимальное значение" + secondMin);
+//		sc.close();
+//	}
+//}
 public class HomeWork {
 	public static void main(String[] args) {
-		Scanner scanner = new Scanner(System.in);
-		char c = scanner.nextLine().charAt(0);
-		System.out.println((int)c);
-		scanner.close();
+		Scanner sc = new Scanner(System.in);
+		int[] array = KeyBoard.getKeyboard(sc);
+		int sum = 0;
+		for (int item: array) {
+			sum += item;
+		}
+		double average = (double) sum / array.length;
+		System.out.println("Среднеее значение: " + average);
+		for (int item: array){
+			if(item > average){
+				System.out.println(item);
+			}
+		}
+		sc.close();
 	}
 }
