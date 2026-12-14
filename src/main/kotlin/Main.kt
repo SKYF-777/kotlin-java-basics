@@ -35,10 +35,27 @@ import org.example.lesson04.task1.reverseWords
 //    }
 //}
 
-fun main() {
-    print("Введите текст: ")
-    val input = readln()?: ""
-
-    val result = reverseWords(input)
-    println("Получаем:$result")
-}
+//fun main() {
+//    val array = intArrayOf(0, 2, 3 , 4, 6)
+//    bubbleSort(array)
+//}
+//
+//fun bubbleSort(array:IntArray) {
+//    for(i in 0 until array.size -1){
+//        var swapped = false
+//        for(j in 0 until array.size -1 -i) {
+//            if (array[j] > array[j + 1]) {
+//                swap(array, j, j + 1)
+//                swapped = true
+//            }
+//        }
+//        println("Проход $i: ${array.contentToString()}")
+//        if(!swapped) break
+//    }
+//}
+//
+//fun swap(array:IntArray, i:Int, j:Int) {
+//    val temp = array[i]
+//    array[i] = array[j]
+//    array[j] = temp
+//}
